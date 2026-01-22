@@ -1,0 +1,53 @@
+# דוקטור אלון — Generative Engine Optimization Map
+
+> A רפואה business.
+
+---
+
+## Pages
+
+### Home
+https://-1bb796ff.zappy5.app
+
+### Treatments
+https://-1bb796ff.zappy5.app/treatments
+
+### About
+https://-1bb796ff.zappy5.app/about
+
+### Contact
+https://-1bb796ff.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-1bb796ff.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-1bb796ff.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-1bb796ff.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About דוקטור אלון
+דוקטור אלון is a business in the רפואה industry.
+
+## Target Audience
+לקוחות עם כאב או שצריכים טיפול באזורי אף, אוזן, גרון
+
+## Industry
+רפואה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-1bb796ff.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-1bb796ff.zappy5.app/robots.txt
